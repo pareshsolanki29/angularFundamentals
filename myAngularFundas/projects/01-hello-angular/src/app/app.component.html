@@ -1,0 +1,11 @@
+<h1>{{player}}</h1>
+<button click="newGame()">Start new Game </button>
+<main>
+    <app-squares
+    *ngFor="let val of squares; let i = index"
+    [value]="val"
+    (click)="makeMove(i)"
+    >
+
+    </app-squares>
+</main>
